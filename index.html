@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional CGPA Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="background"></div>
+
+  <div class="container">
+
+    <div class="card">
+
+      <h1>CGPA Calculator</h1>
+      <p class="subtitle">Professional Student Grade Calculator</p>
+
+      <div id="subjects-container">
+
+      </div>
+
+      <button class="add-btn" onclick="addSubject()">
+        + Add Subject
+      </button>
+
+      <button class="calculate-btn" onclick="calculateCGPA()">
+        Calculate CGPA
+      </button>
+
+      <div class="result-box">
+        <h2 id="cgpa">0.00</h2>
+        <p>Your CGPA</p>
+
+        <div class="details">
+          <span id="credits">Credits: 0</span>
+          <span id="points">Points: 0</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
